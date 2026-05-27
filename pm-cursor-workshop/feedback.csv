@@ -1,0 +1,251 @@
+timestamp,source,author,message
+2026-04-11 10:00,App Store,taylor.sales,Need Salesforce bi-directional sync
+2026-04-24 06:00,Slack,anonymous,App Store: wish it connected to QuickBooks
+2026-04-22 13:00,NPS Survey,jordan.ae,Onboarding wizard skipped SSO setup — had to call support blocking renewal
+2026-04-24 06:00,Sales Email,alex.pm,CS: latency complaints from EU customers
+2026-04-01 06:00,App Store,enterprise-acme,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-15 08:00,Slack,sam.cs,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-26 18:00,CS Call,startup-42,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-17 03:00,Slack,drew.ops,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-03 23:00,Slack,user_48291,App Store 2-star: 'payment flow broken after update'
+2026-04-10 22:00,Slack,morgan.enterprise,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-16 03:00,App Store,user_48291,App Store 2-star: 'payment flow broken after update'
+2026-04-08 07:00,NPS Survey,enterprise-acme,Why does the pay button spin forever? Customers think we're down
+2026-04-28 07:00,NPS Survey,alex.pm,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-02 08:00,CS Call,morgan.enterprise,Need Salesforce bi-directional sync
+2026-04-25 04:00,CS Call,alex.pm,Cart abandonment is insane; checkout has too many steps
+2026-04-28 10:00,Sales Email,taylor.sales,Zapier integration requested again
+2026-04-23 23:00,CS Call,enterprise-acme,Cart abandonment is insane; checkout has too many steps
+2026-04-10 08:00,App Store,drew.ops,"NPS detractor: 'slow, slow, slow'"
+2026-04-07 12:00,App Store,startup-42,Dashboard takes 8+ seconds with 50k rows
+2026-04-26 10:00,Sales Email,drew.ops,API rate limits too low for our volume cc @product
+2026-04-01 11:00,Slack,user_48291,Tooltip on checkout button? Sure but the whole form feels ancient
+2026-04-15 12:00,Slack,riley.support,Competitor undercut us; need clearer value prop on pricing
+2026-04-12 05:00,NPS Survey,startup-42,App Store: 'great product but setup took 2 hours' third time this month
+2026-04-13 17:00,NPS Survey,anonymous,Why does the pay button spin forever? Customers think we're down
+2026-04-24 00:00,NPS Survey,jordan.ae,App Store 2-star: 'payment flow broken after update'
+2026-04-14 02:00,App Store,jordan.ae,Mobile app freezes on reports tab see thread
+2026-04-03 22:00,NPS Survey,startup-42,Why does the pay button spin forever? Customers think we're down cc @product
+2026-04-08 01:00,CS Call,drew.ops,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-24 00:00,App Store,enterprise-acme,Trial ended without warning — angry customer
+2026-04-19 16:00,NPS Survey,jamie.mobile,CS: onboarding docs out of date vs product
+2026-04-26 02:00,NPS Survey,alex.pm,Cart abandonment is insane; checkout has too many steps urgent
+2026-04-03 12:00,App Store,sam.cs,Dashboard takes 8+ seconds with 50k rows third time this month
+2026-04-12 21:00,Sales Email,alex.pm,App Store 5-star: best PM tool we've tried blocking renewal
+2026-04-25 08:00,NPS Survey,jamie.mobile,CS: latency complaints from EU customers
+2026-04-09 02:00,Slack,sam.cs,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-20 22:00,Slack,user_48291,🗣️ Deal blocker: no webhooks for billing events
+2026-04-15 11:00,Slack,alex.pm,App Store: wish it connected to QuickBooks cc @product
+2026-04-19 00:00,App Store,riley.support,Tooltip on checkout button? Sure but the whole form feels ancient
+2026-04-19 21:00,NPS Survey,sam.cs,Sales demo fails when sample data doesn't load
+2026-04-04 23:00,App Store,taylor.sales,Tooltip on checkout button? Sure but the whole form feels ancient
+2026-04-18 02:00,Slack,taylor.sales,App Store: 'great product but setup took 2 hours'
+2026-04-20 09:00,CS Call,morgan.enterprise,App Store: 'great product but setup took 2 hours'
+2026-04-24 17:00,Sales Email,taylor.sales,App Store: wish it connected to QuickBooks
+2026-04-25 17:00,NPS Survey,jordan.ae,Cart abandonment is insane; checkout has too many steps
+2026-04-22 10:00,NPS Survey,taylor.sales,Need Salesforce bi-directional sync cc @product
+2026-04-03 22:00,NPS Survey,sam.cs,Tooltip on checkout button? Sure but the whole form feels ancient blocking renewal
+2026-04-25 07:00,App Store,anonymous,Slack notifications are too noisy — want granular controls
+2026-04-25 21:00,NPS Survey,drew.ops,"NPS detractor: 'slow, slow, slow' third time this month"
+2026-04-14 09:00,App Store,riley.support,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-20 12:00,CS Call,startup-42,CS: onboarding docs out of date vs product
+2026-04-25 00:00,Slack,sam.cs,Love the new analytics view — finally usable
+2026-04-15 21:00,Slack,alex.pm,"NPS detractor: 'slow, slow, slow'"
+2026-04-24 04:00,CS Call,anonymous,New users don't know where to invite teammates
+2026-04-13 18:00,Slack,taylor.sales,Sales: wins when we show roadmap transparency happened again
+2026-04-07 15:00,CS Call,riley.support,Why does the pay button spin forever? Customers think we're down
+2026-04-30 07:00,CS Call,drew.ops,CS: latency complaints from EU customers
+2026-04-12 19:00,Slack,jordan.ae,Dashboard takes 8+ seconds with 50k rows cc @product
+2026-04-12 04:00,App Store,enterprise-acme,New users don't know where to invite teammates
+2026-04-01 09:00,Slack,sam.cs,CS: onboarding docs out of date vs product
+2026-04-16 18:00,NPS Survey,drew.ops,🗣️ Customer said onboarding call was excellent
+2026-04-02 16:00,CS Call,alex.pm,Enterprise buyer asked if we support purchase orders at checkout — we don't see thread
+2026-04-18 08:00,NPS Survey,enterprise-acme,App Store: wish it connected to QuickBooks happened again
+2026-04-08 13:00,Sales Email,jordan.ae,Cart abandonment is insane; checkout has too many steps
+2026-04-18 13:00,App Store,riley.support,App Store 2-star: 'payment flow broken after update'
+2026-04-02 15:00,Sales Email,alex.pm,Why does the pay button spin forever? Customers think we're down
+2026-04-10 17:00,App Store,jordan.ae,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-03 23:00,CS Call,casey.founder,Zapier integration requested again
+2026-04-23 21:00,CS Call,jordan.ae,Zapier integration requested again
+2026-04-12 07:00,Slack,sam.cs,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-14 09:00,Sales Email,anonymous,🗣️ Enterprise trial stalled on performance review
+2026-04-25 14:00,App Store,riley.support,Love the new analytics view — finally usable
+2026-04-30 07:00,App Store,casey.founder,CS: 12 tickets today about checkout timeout happened again
+2026-04-27 14:00,CS Call,user_48291,CS: onboarding docs out of date vs product
+2026-04-22 15:00,CS Call,user_48291,Enterprise wants custom SLA on pricing tier
+2026-04-24 15:00,App Store,alex.pm,App Store: 'great product but setup took 2 hours'
+2026-04-08 10:00,NPS Survey,anonymous,App Store: 'great product but setup took 2 hours'
+2026-04-13 23:00,CS Call,alex.pm,Need in-app checklist for admins
+2026-04-14 17:00,Sales Email,jamie.mobile,Need in-app checklist for admins
+2026-04-08 05:00,Slack,riley.support,New users don't know where to invite teammates
+2026-04-04 23:00,App Store,user_48291,CS: latency complaints from EU customers
+2026-04-02 01:00,Slack,alex.pm,Sales demo fails when sample data doesn't load
+2026-04-04 02:00,Sales Email,morgan.enterprise,Sales: wins when we show roadmap transparency
+2026-04-30 17:00,Sales Email,jamie.mobile,CS: discount requests every week
+2026-04-01 05:00,Slack,startup-42,New users don't know where to invite teammates
+2026-04-30 16:00,NPS Survey,jamie.mobile,New users don't know where to invite teammates
+2026-04-06 04:00,Sales Email,taylor.sales,Cart abandonment is insane; checkout has too many steps
+2026-04-24 20:00,NPS Survey,casey.founder,Enterprise wants custom SLA on pricing tier
+2026-04-22 12:00,Sales Email,drew.ops,CS team is responsive and great
+2026-04-21 06:00,Sales Email,riley.support,New users don't know where to invite teammates
+2026-04-23 05:00,Sales Email,user_48291,App Store: wish it connected to QuickBooks
+2026-04-11 00:00,CS Call,casey.founder,Sales: need Apple Pay at checkout for Q2 pipeline see thread
+2026-04-10 20:00,Sales Email,enterprise-acme,Need in-app checklist for admins blocking renewal
+2026-04-15 02:00,NPS Survey,jamie.mobile,Cart abandonment is insane; checkout has too many steps cc @product
+2026-04-17 14:00,NPS Survey,enterprise-acme,New users don't know where to invite teammates
+2026-04-16 00:00,CS Call,startup-42,CS: 12 tickets today about checkout timeout
+2026-04-24 07:00,NPS Survey,alex.pm,Sales demo fails when sample data doesn't load
+2026-04-02 05:00,Sales Email,casey.founder,🗣️ Enterprise trial stalled on performance review
+2026-04-20 22:00,App Store,anonymous,Zapier integration requested again
+2026-04-29 06:00,Slack,sam.cs,Mobile app freezes on reports tab
+2026-04-08 18:00,Slack,riley.support,Slack notifications are too noisy — want granular controls
+2026-04-15 09:00,Sales Email,riley.support,New users don't know where to invite teammates
+2026-04-04 11:00,Sales Email,jordan.ae,Zapier integration requested again
+2026-04-15 22:00,App Store,user_48291,Need Salesforce bi-directional sync
+2026-04-11 13:00,App Store,jordan.ae,Checkout keeps failing on mobile Safari — lost 3 deals this week
+2026-04-05 21:00,NPS Survey,alex.pm,Search feels laggy compared to competitors third time this month
+2026-04-08 03:00,NPS Survey,anonymous,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-07 23:00,CS Call,sam.cs,Love the new analytics view — finally usable
+2026-04-17 00:00,Sales Email,enterprise-acme,🗣️ Enterprise trial stalled on performance review
+2026-04-30 04:00,NPS Survey,startup-42,Cart abandonment is insane; checkout has too many steps see thread
+2026-04-19 06:00,CS Call,sam.cs,Checkout keeps failing on mobile Safari — lost 3 deals this week
+2026-04-21 21:00,Slack,morgan.enterprise,🗣️ Enterprise trial stalled on performance review cc @product
+2026-04-19 13:00,App Store,enterprise-acme,CS team is responsive and great
+2026-04-23 23:00,Sales Email,jamie.mobile,CS: latency complaints from EU customers
+2026-04-14 18:00,App Store,sam.cs,CS: onboarding docs out of date vs product
+2026-04-20 19:00,NPS Survey,anonymous,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-08 18:00,Sales Email,alex.pm,🗣️ Deal blocker: no webhooks for billing events see thread
+2026-04-26 10:00,CS Call,drew.ops,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-18 08:00,Sales Email,drew.ops,Cart abandonment is insane; checkout has too many steps third time this month
+2026-04-21 22:00,Sales Email,startup-42,App Store: wish it connected to QuickBooks
+2026-04-30 12:00,App Store,riley.support,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-23 15:00,CS Call,morgan.enterprise,🗣️ Deal blocker: no webhooks for billing events
+2026-04-30 23:00,Sales Email,riley.support,Sales: wins when we show roadmap transparency
+2026-04-14 11:00,Slack,enterprise-acme,New users don't know where to invite teammates blocking renewal
+2026-04-10 05:00,Sales Email,riley.support,CS: latency complaints from EU customers
+2026-04-05 06:00,App Store,riley.support,API rate limits too low for our volume
+2026-04-23 18:00,App Store,riley.support,Enterprise buyer asked if we support purchase orders at checkout — we don't
+2026-04-30 18:00,App Store,user_48291,Checkout keeps failing on mobile Safari — lost 3 deals this week
+2026-04-25 11:00,CS Call,jamie.mobile,Trial ended without warning — angry customer urgent
+2026-04-03 04:00,CS Call,jamie.mobile,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-04 03:00,NPS Survey,user_48291,Why does the pay button spin forever? Customers think we're down
+2026-04-13 23:00,Slack,alex.pm,Slack notifications are too noisy — want granular controls happened again
+2026-04-27 09:00,App Store,startup-42,CS: 12 tickets today about checkout timeout
+2026-04-13 16:00,NPS Survey,morgan.enterprise,Mobile app freezes on reports tab
+2026-04-05 05:00,App Store,user_48291,Need in-app checklist for admins third time this month
+2026-04-08 09:00,NPS Survey,sam.cs,Why does the pay button spin forever? Customers think we're down
+2026-04-26 08:00,Sales Email,riley.support,CS: 12 tickets today about checkout timeout
+2026-04-30 23:00,Sales Email,sam.cs,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-27 16:00,NPS Survey,user_48291,🗣️ Deal blocker: no webhooks for billing events
+2026-04-24 05:00,App Store,user_48291,🗣️ CFO wants annual invoice; self-serve only monthly
+2026-04-04 01:00,Slack,taylor.sales,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-25 06:00,CS Call,jamie.mobile,CS: discount requests every week
+2026-04-12 14:00,NPS Survey,drew.ops,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-19 10:00,CS Call,anonymous,Dashboard takes 8+ seconds with 50k rows
+2026-04-29 18:00,NPS Survey,anonymous,Why does the pay button spin forever? Customers think we're down
+2026-04-08 11:00,Sales Email,drew.ops,App Store 5-star: best PM tool we've tried
+2026-04-25 23:00,Sales Email,user_48291,🗣️ Deal blocker: no webhooks for billing events
+2026-04-18 10:00,CS Call,casey.founder,Pricing page confusing — seat vs usage
+2026-04-30 14:00,Sales Email,riley.support,Slack notifications are too noisy — want granular controls
+2026-04-24 11:00,Slack,jamie.mobile,Zapier integration requested again
+2026-04-18 05:00,NPS Survey,jordan.ae,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-03 07:00,App Store,drew.ops,API rate limits too low for our volume
+2026-04-19 20:00,Slack,alex.pm,Sales demo fails when sample data doesn't load
+2026-04-19 16:00,Sales Email,sam.cs,Enterprise buyer asked if we support purchase orders at checkout — we don't
+2026-04-14 06:00,NPS Survey,jordan.ae,Cart abandonment is insane; checkout has too many steps
+2026-04-05 20:00,Sales Email,sam.cs,Dashboard takes 8+ seconds with 50k rows
+2026-04-13 10:00,NPS Survey,enterprise-acme,Slack notifications are too noisy — want granular controls
+2026-04-11 09:00,Sales Email,drew.ops,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-22 16:00,App Store,sam.cs,Cart abandonment is insane; checkout has too many steps
+2026-04-22 15:00,CS Call,jordan.ae,CS: 12 tickets today about checkout timeout
+2026-04-25 17:00,Sales Email,taylor.sales,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-24 13:00,NPS Survey,morgan.enterprise,App Store: 'great product but setup took 2 hours'
+2026-04-30 18:00,App Store,anonymous,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-02 20:00,CS Call,enterprise-acme,Sales demo fails when sample data doesn't load
+2026-04-29 07:00,App Store,jamie.mobile,Sales demo fails when sample data doesn't load
+2026-04-26 04:00,CS Call,sam.cs,🗣️ Customer said onboarding call was excellent
+2026-04-01 15:00,App Store,morgan.enterprise,Trial ended without warning — angry customer cc @product
+2026-04-15 10:00,NPS Survey,enterprise-acme,🗣️ CFO wants annual invoice; self-serve only monthly see thread
+2026-04-29 18:00,NPS Survey,morgan.enterprise,Onboarding wizard skipped SSO setup — had to call support
+2026-04-02 12:00,NPS Survey,sam.cs,CS team is responsive and great
+2026-04-04 20:00,Sales Email,sam.cs,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-19 22:00,App Store,enterprise-acme,App Store: wish it connected to QuickBooks
+2026-04-13 12:00,CS Call,casey.founder,Checkout keeps failing on mobile Safari — lost 3 deals this week urgent
+2026-04-25 03:00,App Store,taylor.sales,New users don't know where to invite teammates
+2026-04-11 06:00,Sales Email,anonymous,CS: 12 tickets today about checkout timeout
+2026-04-20 14:00,CS Call,user_48291,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-29 21:00,NPS Survey,taylor.sales,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-13 18:00,Sales Email,enterprise-acme,App Store 2-star: 'payment flow broken after update'
+2026-04-17 09:00,Sales Email,sam.cs,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-30 20:00,CS Call,jordan.ae,App Store 2-star: 'payment flow broken after update'
+2026-04-25 03:00,Slack,anonymous,CS team is responsive and great
+2026-04-10 19:00,NPS Survey,startup-42,🗣️ Deal blocker: no webhooks for billing events
+2026-04-11 16:00,App Store,user_48291,CS: onboarding docs out of date vs product
+2026-04-19 19:00,Slack,anonymous,Checkout keeps failing on mobile Safari — lost 3 deals this week
+2026-04-14 22:00,Sales Email,taylor.sales,New users don't know where to invite teammates see thread
+2026-04-16 14:00,NPS Survey,drew.ops,Tooltip on checkout button? Sure but the whole form feels ancient
+2026-04-21 13:00,CS Call,enterprise-acme,🗣️ Customer said onboarding call was excellent
+2026-04-04 05:00,App Store,startup-42,Pricing page confusing — seat vs usage
+2026-04-24 18:00,CS Call,sam.cs,CS team is responsive and great
+2026-04-06 06:00,Sales Email,casey.founder,Pricing page confusing — seat vs usage
+2026-04-17 06:00,CS Call,sam.cs,App Store: wish it connected to QuickBooks
+2026-04-14 23:00,NPS Survey,alex.pm,Zapier integration requested again happened again
+2026-04-30 21:00,CS Call,user_48291,App Store: wish it connected to QuickBooks
+2026-04-13 23:00,Sales Email,sam.cs,New users don't know where to invite teammates urgent
+2026-04-16 19:00,NPS Survey,morgan.enterprise,Tooltip on checkout button? Sure but the whole form feels ancient cc @product
+2026-04-18 16:00,Slack,jamie.mobile,CS: latency complaints from EU customers
+2026-04-10 06:00,Sales Email,jamie.mobile,🗣️ Enterprise trial stalled on performance review see thread
+2026-04-16 16:00,NPS Survey,user_48291,App Store 5-star: best PM tool we've tried third time this month
+2026-04-06 05:00,Sales Email,sam.cs,App Store: 'great product but setup took 2 hours'
+2026-04-01 21:00,Slack,startup-42,App Store: wish it connected to QuickBooks
+2026-04-09 18:00,Slack,startup-42,New users don't know where to invite teammates
+2026-04-10 22:00,CS Call,startup-42,"NPS detractor: 'slow, slow, slow'"
+2026-04-07 04:00,App Store,drew.ops,Checkout keeps failing on mobile Safari — lost 3 deals this week
+2026-04-06 14:00,Slack,casey.founder,Enterprise buyer asked if we support purchase orders at checkout — we don't urgent
+2026-04-01 16:00,App Store,riley.support,🗣️ CFO wants annual invoice; self-serve only monthly
+2026-04-03 17:00,Sales Email,jamie.mobile,CS: 12 tickets today about checkout timeout
+2026-04-20 06:00,NPS Survey,alex.pm,API rate limits too low for our volume
+2026-04-29 02:00,NPS Survey,riley.support,Love the new analytics view — finally usable
+2026-04-18 03:00,Sales Email,user_48291,Onboarding wizard skipped SSO setup — had to call support cc @product
+2026-04-14 17:00,NPS Survey,taylor.sales,Sales: need Apple Pay at checkout for Q2 pipeline urgent
+2026-04-25 23:00,NPS Survey,enterprise-acme,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-20 08:00,NPS Survey,anonymous,Need in-app checklist for admins
+2026-04-28 22:00,NPS Survey,enterprise-acme,Sales demo fails when sample data doesn't load
+2026-04-10 17:00,Sales Email,casey.founder,Trial ended without warning — angry customer
+2026-04-05 01:00,CS Call,morgan.enterprise,Trial ended without warning — angry customer
+2026-04-07 12:00,Sales Email,sam.cs,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-16 21:00,App Store,drew.ops,Why does the pay button spin forever? Customers think we're down urgent
+2026-04-29 14:00,Slack,morgan.enterprise,Tooltip on checkout button? Sure but the whole form feels ancient
+2026-04-19 01:00,Slack,riley.support,CS: onboarding docs out of date vs product
+2026-04-10 01:00,App Store,user_48291,🗣️ Enterprise trial stalled on performance review happened again
+2026-04-24 17:00,CS Call,sam.cs,Dashboard takes 8+ seconds with 50k rows
+2026-04-19 07:00,NPS Survey,startup-42,API rate limits too low for our volume
+2026-04-24 18:00,Slack,anonymous,CS: discount requests every week
+2026-04-30 23:00,CS Call,casey.founder,App Store 5-star: best PM tool we've tried see thread
+2026-04-25 03:00,Sales Email,sam.cs,New users don't know where to invite teammates
+2026-04-10 04:00,Sales Email,morgan.enterprise,Checkout keeps failing on mobile Safari — lost 3 deals this week happened again
+2026-04-14 20:00,NPS Survey,anonymous,New users don't know where to invite teammates
+2026-04-27 08:00,Slack,user_48291,Checkout keeps failing on mobile Safari — lost 3 deals this week
+2026-04-21 17:00,NPS Survey,jamie.mobile,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-05 20:00,CS Call,morgan.enterprise,New users don't know where to invite teammates
+2026-04-14 03:00,Slack,alex.pm,Sales: need Apple Pay at checkout for Q2 pipeline
+2026-04-13 20:00,App Store,startup-42,Need in-app checklist for admins blocking renewal
+2026-04-06 02:00,Slack,jamie.mobile,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-05-01 00:00,App Store,drew.ops,Slack notifications are too noisy — want granular controls happened again
+2026-04-04 01:00,Sales Email,enterprise-acme,CS: latency complaints from EU customers
+2026-04-04 07:00,CS Call,anonymous,Checkout keeps failing on mobile Safari — lost 3 deals this week
+2026-04-18 19:00,CS Call,sam.cs,App Store: 'great product but setup took 2 hours'
+2026-04-27 08:00,Sales Email,enterprise-acme,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-05 12:00,App Store,morgan.enterprise,Love the new analytics view — finally usable
+2026-04-15 11:00,App Store,casey.founder,"NPS detractor: 'slow, slow, slow' see thread"
+2026-04-05 20:00,NPS Survey,drew.ops,Need Salesforce bi-directional sync
+2026-04-28 12:00,App Store,alex.pm,App Store 2-star: 'payment flow broken after update'
+2026-04-26 16:00,App Store,startup-42,🗣️ AE: prospect bailed because tax line item showed wrong currency
+2026-04-27 19:00,Sales Email,jamie.mobile,Need Salesforce bi-directional sync
+2026-04-25 02:00,NPS Survey,casey.founder,API rate limits too low for our volume
+2026-04-19 18:00,Slack,jamie.mobile,Enterprise wants custom SLA on pricing tier
+2026-04-26 05:00,Slack,casey.founder,🗣️ First-week churn tied to confusing onboarding emails
+2026-04-02 14:00,Slack,casey.founder,🗣️ Enterprise trial stalled on performance review
+2026-04-04 20:00,NPS Survey,anonymous,Pricing page confusing — seat vs usage
+2026-04-02 18:00,Sales Email,startup-42,Mobile app freezes on reports tab
+2026-04-21 07:00,NPS Survey,taylor.sales,Search feels laggy compared to competitors

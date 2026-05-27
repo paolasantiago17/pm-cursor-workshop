@@ -1,0 +1,8 @@
+title,estimate,labels,description
+Add tooltip to checkout button,1,Frontend,"WKT-104. Maps to src/legacy/CheckoutForm.tsx (~1900 lines). Aha: 1pt ticket vs legacy monolith."
+Update settings copy,2,Frontend,"WKT-102. Maps to src/features/settings/SettingsCopy.tsx. Nearly done."
+Fix login redirect,3,Frontend,"WKT-103. Maps to src/features/auth/LoginRedirect.tsx. In progress."
+Reports tab performance,5,Frontend,"WKT-105. Maps to src/features/reports/ReportsTab.tsx."
+Add webhook settings UI,3,Frontend,"WKT-106. Medium scope; limited code linkage."
+Dark mode toggle in header,2,Frontend,"WKT-107. Low coupling."
+Billing invoice export,5,Frontend,"WKT-108. Backend dependency; slip risk."

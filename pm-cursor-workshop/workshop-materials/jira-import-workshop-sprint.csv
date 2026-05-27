@@ -1,0 +1,58 @@
+Issue id,Issue key,Summary,Description,Status,Project key,Project name,Creator,Created,Updated,URL,Priority,Issue Type,Release
+10401,WKT-104,Add tooltip to checkout button,"## Workshop demo (WKT-104)
+
+Add `title` tooltip on checkout submit button (`#checkout-submit`).
+
+**Repo:** `src/legacy/CheckoutForm.tsx` (~1900 lines, legacy monolith)
+
+**Estimate:** 1 point | **Team:** Frontend | **Risk:** Board shows trivial UI; codebase requires touching legacy checkout.
+
+**Story points:** 1",In Progress,WKT,Workshop Frontend,paola@psproductperson.com,2026-05-12 09:00:00,2026-05-19 14:30:00,https://acme-corp.atlassian.net/browse/WKT-104,Low,Story,Workshop Sprint
+10411,WKT-102,Update settings copy,"## Workshop demo (WKT-102)
+
+Update workspace settings headline and subtitle copy.
+
+**Repo:** `src/features/settings/SettingsCopy.tsx` (~22 lines)
+
+**Estimate:** 2 points | **Team:** Frontend | **Status:** Nearly done
+
+**Story points:** 2",In Progress,WKT,Workshop Frontend,paola@psproductperson.com,2026-05-12 09:00:00,2026-05-19 14:30:00,https://acme-corp.atlassian.net/browse/WKT-102,Low,Story,Workshop Sprint
+10421,WKT-103,Fix login redirect,"## Workshop demo (WKT-103)
+
+Fix `returnTo` query param handling after login.
+
+**Repo:** `src/features/auth/LoginRedirect.tsx` (~24 lines)
+
+**Estimate:** 3 points | **Team:** Frontend | **Status:** In progress
+
+**Story points:** 3",In Progress,WKT,Workshop Frontend,paola@psproductperson.com,2026-05-12 09:00:00,2026-05-19 14:30:00,https://acme-corp.atlassian.net/browse/WKT-103,Medium,Story,Workshop Sprint
+10431,WKT-105,Reports tab performance,"## Workshop demo (WKT-105)
+
+Improve render performance for large metric tables on Reports tab.
+
+**Repo:** `src/features/reports/ReportsTab.tsx`
+
+**Estimate:** 5 points | **Team:** Frontend
+
+**Story points:** 5",To Do,WKT,Workshop Frontend,paola@psproductperson.com,2026-05-12 09:00:00,2026-05-19 14:30:00,https://acme-corp.atlassian.net/browse/WKT-105,High,Story,Workshop Sprint
+10441,WKT-106,Add webhook settings UI,"## Workshop demo (WKT-106)
+
+New settings section for outbound webhook configuration.
+
+**Estimate:** 3 points | **Team:** Frontend | **Risk:** Scope creep
+
+**Story points:** 3",To Do,WKT,Workshop Frontend,paola@psproductperson.com,2026-05-12 09:00:00,2026-05-19 14:30:00,https://acme-corp.atlassian.net/browse/WKT-106,Medium,Story,Workshop Sprint
+10451,WKT-107,Dark mode toggle in header,"## Workshop demo (WKT-107)
+
+Add theme toggle to app header; persist preference.
+
+**Estimate:** 2 points | **Team:** Frontend
+
+**Story points:** 2",To Do,WKT,Workshop Frontend,paola@psproductperson.com,2026-05-12 09:00:00,2026-05-19 14:30:00,https://acme-corp.atlassian.net/browse/WKT-107,Low,Story,Workshop Sprint
+10461,WKT-108,Billing invoice export,"## Workshop demo (WKT-108)
+
+Export annual invoices as PDF from billing settings.
+
+**Estimate:** 5 points | **Team:** Frontend | **Risk:** Backend dependency
+
+**Story points:** 5",To Do,WKT,Workshop Frontend,paola@psproductperson.com,2026-05-12 09:00:00,2026-05-19 14:30:00,https://acme-corp.atlassian.net/browse/WKT-108,High,Story,Workshop Sprint
